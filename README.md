@@ -1,3 +1,4 @@
+# PROJECT IS NO LONGER MAINTAINED DUE TO TIME CONSTRAIN AND PERSONAL INTEREST, PLEASE CHECK OUT FORKS OF THIS PROJECT OR FORK ONE YOURSELF :)
 # PhantomCtrl
 
 A homebrew Atmosphère **sysmodule** for the Nintendo Switch **Lite** that enables
